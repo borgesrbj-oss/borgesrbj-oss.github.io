@@ -1,6 +1,6 @@
 {
   "username": "borgesrbj-oss",
-  "generated_at": "2026-11-29T17:55:49.330Z",
+  "generated_at": "2026-12-03T11:41:51.934Z",
   "repositories": [
     {
       "name": "r10tri",
@@ -10,6 +10,7 @@
         "TypeScript",
         "JavaScript",
         "CSS",
+        "PLpgSQL",
         "HTML"
       ],
       "stargazers_count": 0,
