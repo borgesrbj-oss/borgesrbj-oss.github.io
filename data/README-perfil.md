@@ -10,7 +10,7 @@ A lista abaixo reúne meus repositórios públicos e é atualizada automaticamen
 
 | Projeto | Descrição | Linguagens | Estrelas | Atualização | Demo |
 | --- | --- | --- | ---: | --- | --- |
-| [r10tri](https://github.com/borgesrbj-oss/r10tri) | Gestão de treinos de triatlo, atletas e exportações com Next.js, React e PostgreSQL. | TypeScript, JavaScript, CSS, PLpgSQL, HTML | 0 | 14/11/2026 | — |
+| [r10tri](https://github.com/borgesrbj-oss/r10tri) | Gestão de treinos de triatlo, atletas e exportações com Next.js, React e PostgreSQL. | TypeScript, JavaScript, CSS, PLpgSQL, PowerShell, HTML | 0 | 14/11/2026 | — |
 | [borgesrbj-oss](https://github.com/borgesrbj-oss/borgesrbj-oss) | Perfil de Ricardo com lista automática dos projetos públicos no GitHub. | JavaScript | 0 | 13/11/2026 | — |
 | [borgesrbj-oss.github.io](https://github.com/borgesrbj-oss/borgesrbj-oss.github.io) | Portfólio de Ricardo com projetos públicos, busca por linguagem e atualização automática. | JavaScript, HTML | 0 | 13/11/2026 | [Abrir](https://borgesrbj-oss.github.io/) |
 | [app-baba-jogadores](https://github.com/borgesrbj-oss/app-baba-jogadores) | Descrição não informada no GitHub. | JavaScript, CSS, HTML | 0 | 28/09/2026 | — |
@@ -19,4 +19,4 @@ A lista abaixo reúne meus repositórios públicos e é atualizada automaticamen
 | [Artilharia](https://github.com/borgesrbj-oss/Artilharia) | Descrição não informada no GitHub. | Não identificadas | 0 | 23/03/2026 | — |
 | [artilhariaFutCoreano](https://github.com/borgesrbj-oss/artilhariaFutCoreano) | Artilharia | Não identificadas | 0 | 23/03/2026 | — |
 
-_Última atualização da lista: 03/12/2026._
+_Última atualização da lista: 04/12/2026._
